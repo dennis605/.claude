@@ -1,0 +1,16 @@
+# Ignore everything
+*
+
+# But not these Setup files
+!.env
+!.gitignore
+!CLAUDE.MD
+!agents/
+!bin/
+!claude-image-mcp/
+!downloads/
+!plugins/
+!settings.json
+!settings.local.json
+!skills/
+!.claude/

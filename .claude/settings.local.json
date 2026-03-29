@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__image-helper__describe_image",
+      "Bash(python3:*)",
+      "Read(//Users/dennisschonig/projects/**)",
+      "Read(//Users/dennisschonig/projekte/**)",
+      "Read(//Users/dennisschonig/**)"
+    ]
+  }
+}
